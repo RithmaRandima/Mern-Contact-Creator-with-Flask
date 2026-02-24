@@ -44,6 +44,7 @@ const App = () => {
         contacts={contacts}
         updateContact={openEditModel}
         updateCallback={onUpdate}
+        openModel={openModel}
       />
       <button onClick={openModel}> Create new Contact</button>
       {isModalOpen && (
